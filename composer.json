@@ -34,7 +34,7 @@
         "phpmd/phpmd": "^3.0",
         "phpunit/phpunit": "^12.5.12",
         "squizlabs/php_codesniffer": "^4.0",
-        "systemsdk/phpcpd": "^8.3"
+        "systemsdk/phpcpd": "^9.3"
     },
     "autoload": {
         "psr-4": {
